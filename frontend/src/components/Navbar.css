@@ -1,0 +1,55 @@
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 24px;
+  background:#0a3d62;
+  color:white;
+}
+
+.nav-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo{
+  width:35px;
+}
+
+.title{
+  font-weight:bold;
+  font-size:20px;
+}
+
+.nav-right a{
+  margin-left:20px;
+  color:white;
+  text-decoration:none;
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.profile-wrapper{
+  position:relative;
+  width:100px;
+  display:inline-flex;
+}
+
+.hoverprofile{
+  position:absolute;
+  top:20px;
+  right:0;
+  background:white;
+  color:black;
+  padding:10px;
+  box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+.logout{
+  cursor:pointer;
+}
