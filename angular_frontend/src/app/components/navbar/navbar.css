@@ -1,0 +1,51 @@
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+    padding:4px;
+    background-color: black;
+    padding-left:24px;
+    color: white;
+}
+
+.first{
+    font-weight:900;
+    font-size:40px;
+}
+
+a{
+    cursor:pointer;
+}
+
+.second{
+    display:flex;
+    padding:5px;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    font-size:20px;
+}
+
+.third{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size:20px;
+    padding-right:24px;
+    position:relative;
+    cursor: pointer;
+}
+
+.fourth{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: grey;
+    padding: 20px;
+    width: 300px;
+    height:150px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    margin-right: 10px;
+}

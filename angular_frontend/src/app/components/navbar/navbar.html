@@ -1,0 +1,25 @@
+<div class="navbar">
+    <div class="first">
+        <h1>BankLoan</h1>
+    </div>
+
+    <div class="second">
+        <a routerLink="/">Home</a>
+        <a routerLink="/apply">Apply</a>
+        <a routerLink="/status">Applications</a>
+    </div>
+
+    <div class="third" (mouseenter)="sethover()" (mouseleave)="removehover()">
+        <h3 *ngIf="sign">Profile</h3> 
+        <a *ngIf="!sign" routerLink="/login">Login</a>
+
+    <div class="fourth" *ngIf="hover && sign">
+        <h3>{{user.id}}</h3>
+        <h3>{{user.name}}</h3>
+        <a (click)="onLogout()">Logout</a>
+
+    </div>
+
+    </div>
+
+</div>

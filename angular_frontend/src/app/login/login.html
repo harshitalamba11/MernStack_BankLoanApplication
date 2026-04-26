@@ -1,0 +1,15 @@
+<h1>Login</h1>
+
+<form (ngSubmit)="onLogin()">
+  <h3>Email</h3>
+  <input type="email" name="email" [(ngModel)]="email" placeholder="Enter your email">
+
+  <h3>Password</h3>
+  <input type="password" name="password" [(ngModel)]="password">
+
+  <p>Not Registered yet? 
+    <a routerLink="/register">Register here</a>
+  </p>
+
+  <button type="submit">Login</button>
+</form>

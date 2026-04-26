@@ -1,0 +1,43 @@
+
+      <form (ngSubmit)="onRegister()">
+        <h3>Full Name: </h3>
+        <input type="text" placeholder="Enter your name" name="fullName" [(ngModel)]="fullName" />
+        <h3>Email: </h3>
+        <input type="email" placeholder="Enter your Email" name="email" [(ngModel)]="email"/>
+        <h3>Password: </h3>
+        <input type="password" placeholder="Enter your password" name="password" [(ngModel)]="password"/>
+        <h3>Phone: </h3>
+        <input type="tel" pattern="[0-9]{10}" maxLength="10" placeholder="Enter you phone number" name="phone" [(ngModel)]="phone"/>
+        <h3>Date of Birth: </h3>
+        <input type="date" placeholder="Enter you birthdate" name="dob" [(ngModel)]="dob"/>
+        <h3>Gender: </h3>
+        <select name="gender" [(ngModel)]="gender">
+            <option value="" >Select</option>
+            <option value="male" >Male</option>
+            <option value="female" >Female</option>
+            <option value="other" >Other</option>
+        </select>
+        <hr/>
+
+        <h2>Permanent Address</h2>
+        <h3>City: </h3>
+        <input
+            type="text"
+            name="city"
+            placeholder="Enter your city"
+            [(ngModel)]="city"
+        />
+        <h3>State: </h3>
+        <input type="text" placeholder="Enter you state" name="state" [(ngModel)]="state"/>
+        <h3>Pincode</h3>
+        <input type="text" placeholder="Enter the pincode" name="pincode" [(ngModel)]="pincode"/>
+        <hr/>
+        <h2>Document Info</h2>
+        <h3>PAN: </h3>
+        <input type="text" placeholder="PAN Card Number" name="pan" [(ngModel)]="pan"/>
+        <h3>Aadhar Card</h3>
+        <input type="text" placeholder='Aadhar Card Number' name="aadhaar" [(ngModel)]="aadhaar"/>
+        <button type="submit">Register</button>
+
+      </form>
+
